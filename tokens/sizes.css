@@ -1,0 +1,65 @@
+:root {
+  --icon-sm: calc(1rem * var(--type-scale));
+  --icon-md: calc(1.25rem * var(--type-scale));
+  --icon-lg: calc(1.5rem * var(--type-scale));
+  --icon-xl: calc(2rem * var(--type-scale));
+  --icon-control: var(--icon-md);
+  --control-sm: 2rem;
+  --control-md: 2.75rem;
+  --control-lg: 3rem;
+  --button-min-inline-sm: calc(4rem * var(--type-scale));
+  --button-min-inline-md: calc(5rem * var(--type-scale));
+  --button-min-inline-lg: calc(5.5rem * var(--type-scale));
+  --floating-chrome-pad-start: var(--space-4);
+  --floating-chrome-pad-end: var(--space-2);
+  --floating-chrome-pad-block: var(--floating-chrome-pad-start) var(--floating-chrome-pad-end);
+  --floating-chrome-inline: var(--space-4);
+  --floating-chrome-block-size: calc(
+    var(--floating-chrome-pad-start) + var(--control-md) + var(--floating-chrome-pad-end)
+  );
+  --browser-toolbar-room: max(env(safe-area-inset-bottom, 0px), 100lvh - 100dvh);
+  --layer-bleed: max(4rem, 5lvh);
+  --tabbar-lift: env(safe-area-inset-bottom, 0px);
+  --floating-chrome-room: calc(
+    env(safe-area-inset-top, 0px) + var(--floating-chrome-block-size) + var(--space-2)
+  );
+  --cover-band-share: 0.01;
+  --cover-max-block: min(62svh, 30rem);
+  --hit-reach-sm: calc((var(--control-md) - var(--control-sm)) / 2);
+  --wheel-row: max(44px, calc(2.25rem * var(--type-scale)));
+  --avatar-xl: calc(var(--control-lg) * 1.5);
+  --switch-inline: 2.875rem;
+  --switch-block: 1.75rem;
+  --action-min-inline: calc(6rem * var(--type-scale));
+  --dialog-inline-size: calc(21.25rem * var(--type-scale));
+  --form-dialog-inline-size: calc(28rem * var(--type-scale));
+  --tile-sm: 2rem;
+  --tile-md: 2.5rem;
+  --badge-size: 1.5rem;
+  --avatar-overlap: var(--space-1);
+  --ring-width: 2px;
+  --tile-ring-width: 1px;
+  --focus-outline-width: 2px;
+  --focus-outline-offset: 2px;
+  --focus-outline-reach: calc(var(--focus-outline-width) + var(--focus-outline-offset));
+  --focus-glow-blur: 16px;
+  --focus-reach: var(--focus-outline-reach);
+  --progress-size: 0.5rem;
+  --bubble-media: 17rem;
+  --fab-size: var(--control-md);
+  --fab-lift: var(--space-3);
+  --fab-reserve: calc(var(--fab-lift) + var(--fab-size) + var(--space-3));
+  --fab-disc-room: 0px;
+  --floating-actions-room: 0px;
+  --fab-room: calc(var(--fab-disc-room) + var(--floating-actions-room));
+  --fab-inset: var(--space-4);
+  --fab-reserve-inline: calc(var(--fab-inset) + var(--fab-size) + var(--space-3));
+  --fab-room-inline: 0px;
+}
+
+@media (width >= 48rem) {
+  :root {
+    --fab-size: var(--control-lg);
+    --fab-inset: var(--space-6);
+  }
+}

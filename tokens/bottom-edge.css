@@ -1,0 +1,30 @@
+/*
+ * Who owns the bottom of the screen (Gary 11-25 13:00, REQ-UIQ-021.A3).
+ *
+ * Whatever sits statically at the bottom (the tab bar, a compact sheet or popup) owns the
+ * bottom edge. It registers by carrying `data-bottom-owner` and setting `--bottom-owner-surface`
+ * to its own colour; the topmost owner is simply the one painted last, so a sheet takes the
+ * bottom over the tab bar while it is open and hands it back when it unmounts.
+ *
+ * The owner sits flush on the layout viewport's bottom, adds env(safe-area-inset-bottom) to its
+ * own padding, and this rule continues its surface below the layout viewport, behind iOS Safari's
+ * expanded toolbar and through the toolbar's collapse animation, as copies of the surface stacked
+ * downward (box-shadow): no overflow clips them and no corner radius bends them, and each step is
+ * shorter than any owner so the copies join with no gap. Safari 26 samples a fixed, opaque,
+ * full-width box at the bottom edge and tints its toolbar with that colour, so the URL bar sits
+ * on the owner's surface in both bar states.
+ *
+ * With no owner, nothing paints there and the page itself runs under the URL bar.
+ */
+:root {
+  --bottom-owner-step: 2.5rem;
+}
+
+[data-bottom-owner] {
+  background-color: var(--bottom-owner-surface);
+  box-shadow:
+    0 var(--bottom-owner-step) 0 0 var(--bottom-owner-surface),
+    0 calc(2 * var(--bottom-owner-step)) 0 0 var(--bottom-owner-surface),
+    0 calc(3 * var(--bottom-owner-step)) 0 0 var(--bottom-owner-surface),
+    0 calc(4 * var(--bottom-owner-step)) 0 0 var(--bottom-owner-surface);
+}

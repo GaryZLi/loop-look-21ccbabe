@@ -1,0 +1,26 @@
+.hero.noCover.immersive,.hero.noCover.poster{isolation:isolate;color:var(--color-text-on-scrim)}
+.hero.noCover.immersive:after,.hero.noCover.poster:after{content:'';position:absolute;inset:0;background:var(--color-scrim-dim);z-index:-1}
+.hero.noCover.immersive h1,.hero.noCover.poster h1{color:var(--color-text-on-scrim)}
+.envelope:before{block-size:42%}
+.coverMedia[data-arrangement=full]{grid-template-columns:1fr;grid-template-rows:1fr}
+.coverMedia[data-arrangement=full] .coverCell:not(:first-child){display:none}
+.coverMedia[data-arrangement=side]{grid-template-columns:1fr 1fr;grid-template-rows:1fr}
+.coverMedia[data-arrangement=side] .coverCell{grid-row:auto}
+.coverMedia[data-arrangement=stacked]{grid-template-columns:1fr;grid-template-rows:1fr 1fr}
+.coverMedia[data-arrangement=stacked] .coverCell{grid-row:auto}
+.coverMedia[data-arrangement=quad]{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.coverMedia[data-arrangement=quad] .coverCell{grid-row:auto}
+.coverMedia[data-arrangement=large-left]{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr}
+.coverMedia[data-arrangement=large-right]{grid-template-columns:1fr 2fr;grid-template-rows:1fr 1fr}
+.coverMedia[data-arrangement=large-right] .coverCell:first-child{grid-column:2;grid-row:span 2}
+.coverMedia[data-arrangement=large-top]{grid-template-columns:1fr 1fr;grid-template-rows:2fr 1fr}
+.coverMedia[data-arrangement=large-top] .coverCell:first-child{grid-column:span 2;grid-row:auto}
+.coverMedia[data-arrangement=large-bottom]{grid-template-columns:1fr 1fr;grid-template-rows:1fr 2fr}
+.coverMedia[data-arrangement=large-bottom] .coverCell:first-child{grid-column:span 2;grid-row:2}
+.mini[data-kind=large-left] i:first-child{grid-row:span 2}.mini[data-kind=large-right] i:first-child{grid-column:2;grid-row:span 2}
+.mini[data-kind=large-top],.mini[data-kind=large-bottom]{grid-template-columns:1fr 1fr;grid-template-rows:2fr 1fr}
+.mini[data-kind=large-top] i:first-child{grid-column:span 2}.mini[data-kind=large-bottom] i:first-child{grid-column:span 2;grid-row:2}
+
+.app{position:relative;isolation:isolate}.bgScene{z-index:-1;min-block-size:100%;inline-size:100%;block-size:100%}
+
+.coverCell{min-inline-size:0;min-block-size:0;overflow:hidden;position:relative}.coverCell img{display:block;inline-size:100%;block-size:100%;object-fit:cover}.coverMedia.three .coverCell:first-child{grid-row:span 2}.coverMedia[data-arrangement=quad] .coverCell:first-child,.coverMedia[data-arrangement=stacked] .coverCell:first-child,.coverMedia[data-arrangement=side] .coverCell:first-child{grid-row:auto}.hero.immersive.hasCover:has([data-custom-color]) h1{background:var(--color-surface-page)}

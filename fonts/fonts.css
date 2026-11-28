@@ -1,0 +1,1215 @@
+/*
+ * Outfit variable font, registered from static HTML (see index.html) rather than from the bundled
+ * `@fontsource-variable/outfit` CSS. Registered inside the JS bundle, the woff2 request only fired
+ * after the whole module graph loaded, so every refresh painted a fallback face first and visibly
+ * swapped to Outfit (FOUT). Loaded from HTML (plus a `<link rel="preload">` for the latin file),
+ * the font is in flight before the app JS even starts executing.
+ *
+ * The two @font-face rules are copied verbatim from @fontsource-variable/outfit's wght.css, with
+ * src pointed at the self-hosted files alongside this sheet. Keep the family name in sync with
+ * tokens.css `--font-ui` ('Outfit Variable').
+ */
+
+/* outfit-latin-wght-normal */
+@font-face {
+  font-family: 'Outfit Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url(./outfit-latin-wght-normal.6c18d579.woff2) format('woff2-variations');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* outfit-latin-ext-wght-normal */
+@font-face {
+  font-family: 'Outfit Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url(./outfit-latin-ext-wght-normal.0f53d1c0.woff2) format('woff2-variations');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Newsreader Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(./newsreader-latin-wght-normal.YpgTIdmj.woff2) format('woff2-variations');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Newsreader Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url(./newsreader-latin-ext-wght-normal.rG-p7VMy.woff2) format('woff2-variations');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Newsreader Fallback';
+  font-weight: 200 500;
+  src: local('Georgia');
+  size-adjust: 97.4%;
+  ascent-override: 76%;
+  descent-override: 27.7%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Newsreader Fallback';
+  font-weight: 600 800;
+  src: local('Georgia Bold'), local('Georgia-Bold');
+  size-adjust: 88.4%;
+  ascent-override: 83.7%;
+  descent-override: 30.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Outfit Fallback';
+  font-weight: 100 600;
+  src: local('Arial'), local('ArialMT');
+  size-adjust: 99.3%;
+  ascent-override: 100.7%;
+  descent-override: 26.2%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Outfit Fallback';
+  font-weight: 601 900;
+  src: local('Arial Bold'), local('Arial-BoldMT');
+  size-adjust: 95.8%;
+  ascent-override: 104.4%;
+  descent-override: 27.1%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Caveat Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 700;
+  src: url(./caveat-latin-wght-normal.7a0049db.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Sorts Mill Goudy';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./sorts-mill-goudy-latin-400-normal.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Sorts Mill Goudy';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./sorts-mill-goudy-latin-400-italic.woff2) format('woff2');
+}
+
+@font-face {
+  font-family: 'Loop Title Outfit';
+  font-style: normal;
+  font-display: block;
+  font-weight: 100 900;
+  src: url(./outfit-latin-wght-normal.6c18d579.woff2) format('woff2-variations');
+  size-adjust: 100%;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Outfit';
+  font-style: normal;
+  font-display: block;
+  font-weight: 100 900;
+  src: url(./outfit-latin-ext-wght-normal.0f53d1c0.woff2) format('woff2-variations');
+  size-adjust: 100%;
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Newsreader';
+  font-style: normal;
+  font-display: block;
+  font-weight: 200 800;
+  src: url(./newsreader-latin-wght-normal.YpgTIdmj.woff2) format('woff2-variations');
+  size-adjust: 101.9%;
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Newsreader';
+  font-style: normal;
+  font-display: block;
+  font-weight: 200 800;
+  src: url(./newsreader-latin-ext-wght-normal.rG-p7VMy.woff2) format('woff2-variations');
+  size-adjust: 101.9%;
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Sorts Mill Goudy';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./sorts-mill-goudy-latin-400-normal.woff2) format('woff2');
+  size-adjust: 103.8%;
+}
+
+@font-face {
+  font-family: 'Loop Title Caveat';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400 700;
+  src: url(./caveat-latin-wght-normal.7a0049db.woff2) format('woff2');
+  size-adjust: 117%;
+}
+
+@font-face {
+  font-family: 'Loop Title Great Vibes';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./great-vibes-latin-400-normal.c59dc73d.woff2) format('woff2');
+  size-adjust: 126%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Great Vibes';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./great-vibes-latin-ext-400-normal.b63469c7.woff2) format('woff2');
+  size-adjust: 126%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Dancing Script';
+  font-style: normal;
+  font-display: block;
+  font-weight: 600;
+  src: url(./dancing-script-latin-600-normal.c5fbb04a.woff2) format('woff2');
+  size-adjust: 119%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Dancing Script';
+  font-style: normal;
+  font-display: block;
+  font-weight: 600;
+  src: url(./dancing-script-latin-ext-600-normal.2b8c87be.woff2) format('woff2');
+  size-adjust: 119%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Parisienne';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./parisienne-latin-400-normal.cf3c285d.woff2) format('woff2');
+  size-adjust: 117.2%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Parisienne';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./parisienne-latin-ext-400-normal.652fa578.woff2) format('woff2');
+  size-adjust: 117.2%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Allura';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./allura-latin-400-normal.7d9c8cc9.woff2) format('woff2');
+  size-adjust: 134%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Allura';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./allura-latin-ext-400-normal.5094d993.woff2) format('woff2');
+  size-adjust: 134%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Sacramento';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./sacramento-latin-400-normal.2fcd867d.woff2) format('woff2');
+  size-adjust: 134%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Sacramento';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./sacramento-latin-ext-400-normal.3b06ffc2.woff2) format('woff2');
+  size-adjust: 134%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Pinyon Script';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./pinyon-script-latin-400-normal.3e1f69a2.woff2) format('woff2');
+  size-adjust: 130%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Pinyon Script';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./pinyon-script-latin-ext-400-normal.c208ba67.woff2) format('woff2');
+  size-adjust: 130%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Alex Brush';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./alex-brush-latin-400-normal.461b4c64.woff2) format('woff2');
+  size-adjust: 130%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Alex Brush';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./alex-brush-latin-ext-400-normal.347ba5b8.woff2) format('woff2');
+  size-adjust: 130%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Tangerine';
+  font-style: normal;
+  font-display: block;
+  font-weight: 700;
+  src: url(./tangerine-latin-700-normal.5019ea25.woff2) format('woff2');
+  size-adjust: 150.7%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Pacifico';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./pacifico-latin-400-normal.99ec044a.woff2) format('woff2');
+  size-adjust: 92.3%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Pacifico';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./pacifico-latin-ext-400-normal.0e2fe23a.woff2) format('woff2');
+  size-adjust: 92.3%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Playfair Display';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./playfair-display-latin-500-normal.1e3429a2.woff2) format('woff2');
+  size-adjust: 91%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Playfair Display';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./playfair-display-latin-ext-500-normal.30dee035.woff2) format('woff2');
+  size-adjust: 91%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Cormorant Garamond';
+  font-style: normal;
+  font-display: block;
+  font-weight: 600;
+  src: url(./cormorant-garamond-latin-600-normal.ae062b6d.woff2) format('woff2');
+  size-adjust: 114.5%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Cormorant Garamond';
+  font-style: normal;
+  font-display: block;
+  font-weight: 600;
+  src: url(./cormorant-garamond-latin-ext-600-normal.4993f7f4.woff2) format('woff2');
+  size-adjust: 114.5%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Lora';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./lora-latin-500-normal.03bcdff4.woff2) format('woff2');
+  size-adjust: 93.1%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Lora';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./lora-latin-ext-500-normal.ce50dfd0.woff2) format('woff2');
+  size-adjust: 93.1%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Libre Baskerville';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./libre-baskerville-latin-400-normal.3eb80fbc.woff2) format('woff2');
+  size-adjust: 87.2%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Libre Baskerville';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./libre-baskerville-latin-ext-400-normal.3fc071cd.woff2) format('woff2');
+  size-adjust: 87.2%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Cinzel';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./cinzel-latin-500-normal.2864b2c9.woff2) format('woff2');
+  size-adjust: 90%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Cinzel';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./cinzel-latin-ext-500-normal.08eac55c.woff2) format('woff2');
+  size-adjust: 90%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title EB Garamond';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./eb-garamond-latin-500-normal.7b252686.woff2) format('woff2');
+  size-adjust: 108.1%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title EB Garamond';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./eb-garamond-latin-ext-500-normal.6ba62912.woff2) format('woff2');
+  size-adjust: 108.1%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Abril Fatface';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./abril-fatface-latin-400-normal.edf7a1f3.woff2) format('woff2');
+  size-adjust: 96.6%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Abril Fatface';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./abril-fatface-latin-ext-400-normal.c7cc6ab2.woff2) format('woff2');
+  size-adjust: 96.6%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Montserrat';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./montserrat-latin-500-normal.2b53300f.woff2) format('woff2');
+  size-adjust: 90.4%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Montserrat';
+  font-style: normal;
+  font-display: block;
+  font-weight: 500;
+  src: url(./montserrat-latin-ext-500-normal.e28f60d2.woff2) format('woff2');
+  size-adjust: 90.4%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Josefin Sans';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./josefin-sans-latin-400-normal.242e9878.woff2) format('woff2');
+  size-adjust: 104%;
+  unicode-range:
+    ,
+    U+0000-00FF,
+    U+0131,
+    U+0152-0153,
+    U+02BB-02BC,
+    U+02C6,
+    U+02DA,
+    U+02DC,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+2000-206F,
+    U+20AC,
+    U+2122,
+    U+2191,
+    U+2193,
+    U+2212,
+    U+2215,
+    U+FEFF,
+    U+FFFD;
+}
+
+@font-face {
+  font-family: 'Loop Title Josefin Sans';
+  font-style: normal;
+  font-display: block;
+  font-weight: 400;
+  src: url(./josefin-sans-latin-ext-400-normal.d2167fee.woff2) format('woff2');
+  size-adjust: 104%;
+  unicode-range:
+    ,
+    U+0100-02BA,
+    U+02BD-02C5,
+    U+02C7-02CC,
+    U+02CE-02D7,
+    U+02DD-02FF,
+    U+0304,
+    U+0308,
+    U+0329,
+    U+1D00-1DBF,
+    U+1E00-1E9F,
+    U+1EF2-1EFF,
+    U+2020,
+    U+20A0-20AB,
+    U+20AD-20C0,
+    U+2113,
+    U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Loop Title Mono';
+  src:
+    local('SF Mono'), local('SFMono-Regular'), local('Menlo'), local('Consolas'),
+    local('DejaVu Sans Mono');
+  size-adjust: 97.9%;
+}

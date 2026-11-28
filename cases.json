@@ -1,0 +1,876 @@
+[
+  {
+    "section": 1,
+    "id": "new-empty",
+    "label": "New Loop · empty · no cover",
+    "params": {
+      "view": "create",
+      "empty": 1,
+      "cover": "none"
+    }
+  },
+  {
+    "section": 1,
+    "id": "new-filled-none",
+    "label": "New Loop · filled · no cover",
+    "params": {
+      "view": "create",
+      "cover": "none"
+    }
+  },
+  {
+    "section": 1,
+    "id": "new-filled-photo",
+    "label": "New Loop · filled · photos",
+    "params": {
+      "view": "create"
+    }
+  },
+  {
+    "section": 2,
+    "id": "edit-long",
+    "label": "Edit Loop · 3 photos · long content",
+    "params": {
+      "view": "edit",
+      "title": "long"
+    }
+  },
+  {
+    "section": 3,
+    "id": "make-yours",
+    "label": "Make it yours · live page",
+    "params": {
+      "view": "edit",
+      "panel": "home"
+    }
+  },
+  {
+    "section": 4,
+    "id": "looks",
+    "label": "Looks · applied Sage",
+    "params": {
+      "panel": "Looks"
+    }
+  },
+  {
+    "section": 4,
+    "id": "look-override",
+    "label": "Look · Title overridden",
+    "params": {
+      "panel": "Title",
+      "override": 1
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-classic-photo-Dinner",
+    "label": "sage · classic · photo · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "classic",
+      "cover": "photo",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-classic-photo-long",
+    "label": "sage · classic · photo · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "classic",
+      "cover": "photo",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-classic-art-Dinner",
+    "label": "sage · classic · art · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "classic",
+      "cover": "art",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-classic-art-long",
+    "label": "sage · classic · art · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "classic",
+      "cover": "art",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-classic-none-Dinner",
+    "label": "sage · classic · none · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "classic",
+      "cover": "none",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-classic-none-long",
+    "label": "sage · classic · none · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "classic",
+      "cover": "none",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-immersive-photo-Dinner",
+    "label": "sage · immersive · photo · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "immersive",
+      "cover": "photo",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-immersive-photo-long",
+    "label": "sage · immersive · photo · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "immersive",
+      "cover": "photo",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-immersive-art-Dinner",
+    "label": "sage · immersive · art · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "immersive",
+      "cover": "art",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-immersive-art-long",
+    "label": "sage · immersive · art · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "immersive",
+      "cover": "art",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-immersive-none-Dinner",
+    "label": "sage · immersive · none · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "immersive",
+      "cover": "none",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-immersive-none-long",
+    "label": "sage · immersive · none · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "immersive",
+      "cover": "none",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-minimal-photo-Dinner",
+    "label": "sage · minimal · photo · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "minimal",
+      "cover": "photo",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-minimal-photo-long",
+    "label": "sage · minimal · photo · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "minimal",
+      "cover": "photo",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-minimal-art-Dinner",
+    "label": "sage · minimal · art · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "minimal",
+      "cover": "art",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-minimal-art-long",
+    "label": "sage · minimal · art · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "minimal",
+      "cover": "art",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-minimal-none-Dinner",
+    "label": "sage · minimal · none · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "minimal",
+      "cover": "none",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-minimal-none-long",
+    "label": "sage · minimal · none · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "minimal",
+      "cover": "none",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-poster-photo-Dinner",
+    "label": "sage · poster · photo · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "poster",
+      "cover": "photo",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-poster-photo-long",
+    "label": "sage · poster · photo · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "poster",
+      "cover": "photo",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-poster-art-Dinner",
+    "label": "sage · poster · art · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "poster",
+      "cover": "art",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-poster-art-long",
+    "label": "sage · poster · art · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "poster",
+      "cover": "art",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-poster-none-Dinner",
+    "label": "sage · poster · none · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "poster",
+      "cover": "none",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-sage-poster-none-long",
+    "label": "sage · poster · none · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "sage",
+      "layout": "poster",
+      "cover": "none",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-classic-photo-Dinner",
+    "label": "nightfall · classic · photo · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "classic",
+      "cover": "photo",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-classic-photo-long",
+    "label": "nightfall · classic · photo · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "classic",
+      "cover": "photo",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-classic-art-Dinner",
+    "label": "nightfall · classic · art · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "classic",
+      "cover": "art",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-classic-art-long",
+    "label": "nightfall · classic · art · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "classic",
+      "cover": "art",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-classic-none-Dinner",
+    "label": "nightfall · classic · none · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "classic",
+      "cover": "none",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-classic-none-long",
+    "label": "nightfall · classic · none · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "classic",
+      "cover": "none",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-immersive-photo-Dinner",
+    "label": "nightfall · immersive · photo · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "immersive",
+      "cover": "photo",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-immersive-photo-long",
+    "label": "nightfall · immersive · photo · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "immersive",
+      "cover": "photo",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-immersive-art-Dinner",
+    "label": "nightfall · immersive · art · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "immersive",
+      "cover": "art",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-immersive-art-long",
+    "label": "nightfall · immersive · art · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "immersive",
+      "cover": "art",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-immersive-none-Dinner",
+    "label": "nightfall · immersive · none · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "immersive",
+      "cover": "none",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-immersive-none-long",
+    "label": "nightfall · immersive · none · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "immersive",
+      "cover": "none",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-minimal-photo-Dinner",
+    "label": "nightfall · minimal · photo · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "minimal",
+      "cover": "photo",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-minimal-photo-long",
+    "label": "nightfall · minimal · photo · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "minimal",
+      "cover": "photo",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-minimal-art-Dinner",
+    "label": "nightfall · minimal · art · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "minimal",
+      "cover": "art",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-minimal-art-long",
+    "label": "nightfall · minimal · art · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "minimal",
+      "cover": "art",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-minimal-none-Dinner",
+    "label": "nightfall · minimal · none · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "minimal",
+      "cover": "none",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-minimal-none-long",
+    "label": "nightfall · minimal · none · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "minimal",
+      "cover": "none",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-poster-photo-Dinner",
+    "label": "nightfall · poster · photo · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "poster",
+      "cover": "photo",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-poster-photo-long",
+    "label": "nightfall · poster · photo · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "poster",
+      "cover": "photo",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-poster-art-Dinner",
+    "label": "nightfall · poster · art · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "poster",
+      "cover": "art",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-poster-art-long",
+    "label": "nightfall · poster · art · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "poster",
+      "cover": "art",
+      "title": "long"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-poster-none-Dinner",
+    "label": "nightfall · poster · none · Dinner",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "poster",
+      "cover": "none",
+      "title": "Dinner"
+    }
+  },
+  {
+    "section": 5,
+    "id": "header-nightfall-poster-none-long",
+    "label": "nightfall · poster · none · 120 characters",
+    "params": {
+      "view": "header",
+      "theme": "nightfall",
+      "layout": "poster",
+      "cover": "none",
+      "title": "long"
+    }
+  },
+  {
+    "section": 6,
+    "id": "colors",
+    "label": "Colors · 16 palettes",
+    "params": {
+      "panel": "Colors"
+    }
+  },
+  {
+    "section": 6,
+    "id": "background",
+    "label": "Background · 16 backgrounds",
+    "params": {
+      "panel": "Background"
+    }
+  },
+  {
+    "section": 6,
+    "id": "background-starlight-still",
+    "label": "starlight · still",
+    "params": {
+      "theme": "starlight",
+      "motion": "still",
+      "panel": "Background",
+      "cover": "none"
+    }
+  },
+  {
+    "section": 6,
+    "id": "background-starlight-moving",
+    "label": "starlight · moving",
+    "params": {
+      "theme": "starlight",
+      "motion": "moving",
+      "panel": "Background",
+      "cover": "none"
+    }
+  },
+  {
+    "section": 6,
+    "id": "background-rainfall-still",
+    "label": "rainfall · still",
+    "params": {
+      "theme": "rainfall",
+      "motion": "still",
+      "panel": "Background",
+      "cover": "none"
+    }
+  },
+  {
+    "section": 6,
+    "id": "background-rainfall-moving",
+    "label": "rainfall · moving",
+    "params": {
+      "theme": "rainfall",
+      "motion": "moving",
+      "panel": "Background",
+      "cover": "none"
+    }
+  },
+  {
+    "section": 6,
+    "id": "background-snowfall-still",
+    "label": "snowfall · still",
+    "params": {
+      "theme": "snowfall",
+      "motion": "still",
+      "panel": "Background",
+      "cover": "none"
+    }
+  },
+  {
+    "section": 6,
+    "id": "background-snowfall-moving",
+    "label": "snowfall · moving",
+    "params": {
+      "theme": "snowfall",
+      "motion": "moving",
+      "panel": "Background",
+      "cover": "none"
+    }
+  },
+  {
+    "section": 7,
+    "id": "title-fonts",
+    "label": "Title · ten real font previews",
+    "params": {
+      "panel": "Title"
+    }
+  },
+  {
+    "section": 7,
+    "id": "title-guard",
+    "label": "Title · unreadable custom pick nudged",
+    "params": {
+      "panel": "Title",
+      "override": 1
+    }
+  },
+  {
+    "section": 8,
+    "id": "cover-photos",
+    "label": "Cover · photos",
+    "params": {
+      "panel": "Cover",
+      "view": "edit"
+    }
+  },
+  {
+    "section": 8,
+    "id": "cover-art",
+    "label": "Cover · 24 curated artworks",
+    "params": {
+      "panel": "Cover",
+      "coverTab": "Artwork",
+      "cover": "art"
+    }
+  },
+  {
+    "section": 8,
+    "id": "arrangements",
+    "label": "Cover · all existing arrangements",
+    "params": {
+      "panel": "Arrangement",
+      "view": "edit"
+    }
+  },
+  {
+    "section": 8,
+    "id": "focal",
+    "label": "Cover · drag focal point",
+    "params": {
+      "panel": "Focal point",
+      "view": "edit"
+    }
+  },
+  {
+    "section": 9,
+    "id": "invitation-sage",
+    "label": "Invitation · matched sage",
+    "params": {
+      "panel": "Invitation",
+      "theme": "sage",
+      "cover": "art"
+    }
+  },
+  {
+    "section": 9,
+    "id": "invitation-nightfall",
+    "label": "Invitation · matched nightfall",
+    "params": {
+      "panel": "Invitation",
+      "theme": "nightfall",
+      "cover": "art"
+    }
+  },
+  {
+    "section": 10,
+    "id": "cover-four",
+    "label": "Cover · four photos",
+    "params": {
+      "panel": "Cover",
+      "view": "edit",
+      "count": 4
+    }
+  },
+  {
+    "section": 10,
+    "id": "cover-one",
+    "label": "Cover · one photo",
+    "params": {
+      "panel": "Cover",
+      "count": 1
+    }
+  },
+  {
+    "section": 10,
+    "id": "title-long-fonts",
+    "label": "Title · long text in every face",
+    "params": {
+      "panel": "Title",
+      "title": "long"
+    }
+  },
+  {
+    "section": 10,
+    "id": "role-owner",
+    "label": "Access · owner",
+    "params": {
+      "role": "owner",
+      "preview": ""
+    }
+  },
+  {
+    "section": 10,
+    "id": "role-co-owner",
+    "label": "Access · co-owner",
+    "params": {
+      "role": "co-owner",
+      "preview": ""
+    }
+  },
+  {
+    "section": 10,
+    "id": "role-member",
+    "label": "Access · member",
+    "params": {
+      "role": "member",
+      "preview": 1
+    }
+  },
+  {
+    "section": 10,
+    "id": "role-non-member",
+    "label": "Access · non-member",
+    "params": {
+      "role": "non-member",
+      "preview": 1
+    }
+  },
+  {
+    "section": 10,
+    "id": "loading",
+    "label": "Loading · skeleton",
+    "params": {
+      "status": "loading"
+    }
+  },
+  {
+    "section": 10,
+    "id": "save-error",
+    "label": "Save failure · global popup",
+    "params": {
+      "status": "error"
+    }
+  }
+]

@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "fonts": [
+    {
+      "id": "sans",
+      "name": "Outfit",
+      "category": "sans",
+      "why": "Stable default, clear compact letters and a quiet contemporary tone."
+    },
+    {
+      "id": "montserrat",
+      "name": "Montserrat",
+      "category": "sans",
+      "why": "Geometric alternative with a firmer silhouette."
+    },
+    {
+      "id": "serif",
+      "name": "Newsreader",
+      "category": "serif",
+      "why": "The real Sage title face; editorial and forgiving in long titles."
+    },
+    {
+      "id": "playfair-display",
+      "name": "Playfair Display",
+      "category": "serif",
+      "why": "A clear high-contrast occasion face."
+    },
+    {
+      "id": "lora",
+      "name": "Lora",
+      "category": "serif",
+      "why": "Warm, robust serif for everyday gatherings."
+    },
+    {
+      "id": "abril-fatface",
+      "name": "Abril Fatface",
+      "category": "display",
+      "why": "Confident poster weight, structurally distinct from the serifs."
+    },
+    {
+      "id": "cinzel",
+      "name": "Cinzel",
+      "category": "display",
+      "why": "Inscriptional display choice with distinct capitals."
+    },
+    {
+      "id": "great-vibes",
+      "name": "Great Vibes",
+      "category": "script",
+      "why": "One formal connected script."
+    },
+    {
+      "id": "dancing-script",
+      "name": "Dancing Script",
+      "category": "script",
+      "why": "One informal connected script with stronger small-size strokes."
+    },
+    {
+      "id": "handwritten",
+      "name": "Caveat",
+      "category": "script",
+      "why": "Handwritten rather than calligraphic, for casual gatherings."
+    }
+  ],
+  "dropped": [
+    {
+      "id": "parisienne",
+      "why": "Overlaps formal script, finer strokes at 320px."
+    },
+    {
+      "id": "allura",
+      "why": "Overlaps formal script."
+    },
+    {
+      "id": "sacramento",
+      "why": "Thin monoline script at small sizes."
+    },
+    {
+      "id": "pinyon-script",
+      "why": "More fragile long-title swashes."
+    },
+    {
+      "id": "alex-brush",
+      "why": "Overlaps formal script."
+    },
+    {
+      "id": "tangerine",
+      "why": "Narrow thin letterforms in long titles."
+    },
+    {
+      "id": "pacifico",
+      "why": "Heavy novelty script overlaps playful display."
+    },
+    {
+      "id": "cormorant-garamond",
+      "why": "Overlaps editorial serif; finer strokes."
+    },
+    {
+      "id": "eb-garamond",
+      "why": "Overlaps book serif."
+    },
+    {
+      "id": "libre-baskerville",
+      "why": "Overlaps Lora for this small catalog."
+    },
+    {
+      "id": "classic",
+      "why": "Sorts Mill Goudy overlaps Newsreader."
+    },
+    {
+      "id": "josefin-sans",
+      "why": "Wide tracked silhouette loses space on narrow screens."
+    },
+    {
+      "id": "mono",
+      "why": "Utility character adds little to the gathering range."
+    }
+  ],
+  "looks": [
+    {
+      "id": "sage",
+      "name": "Sage",
+      "revision": 1,
+      "colors": {
+        "id": "sage",
+        "revision": 1
+      },
+      "background": {
+        "id": "sage",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "serif",
+        "color": "palette"
+      },
+      "layout": "classic",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "pearl",
+      "name": "Pearl",
+      "revision": 1,
+      "colors": {
+        "id": "pearl",
+        "revision": 1
+      },
+      "background": {
+        "id": "pearl",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "playfair-display",
+        "color": "palette"
+      },
+      "layout": "minimal",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "nightfall",
+      "name": "Nightfall",
+      "revision": 1,
+      "colors": {
+        "id": "nightfall",
+        "revision": 1
+      },
+      "background": {
+        "id": "nightfall",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "serif",
+        "color": "palette"
+      },
+      "layout": "immersive",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "candlelight",
+      "name": "Candlelight",
+      "revision": 1,
+      "colors": {
+        "id": "candlelight",
+        "revision": 1
+      },
+      "background": {
+        "id": "candlelight",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "lora",
+        "color": "palette"
+      },
+      "layout": "classic",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "revision": 1,
+      "colors": {
+        "id": "emerald",
+        "revision": 1
+      },
+      "background": {
+        "id": "emerald",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "cinzel",
+        "color": "palette"
+      },
+      "layout": "poster",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "revision": 1,
+      "colors": {
+        "id": "midnight",
+        "revision": 1
+      },
+      "background": {
+        "id": "midnight",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "sans",
+        "color": "palette"
+      },
+      "layout": "minimal",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "garnet",
+      "name": "Garnet",
+      "revision": 1,
+      "colors": {
+        "id": "garnet",
+        "revision": 1
+      },
+      "background": {
+        "id": "garnet",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "abril-fatface",
+        "color": "palette"
+      },
+      "layout": "poster",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "plum",
+      "name": "Plum Dusk",
+      "revision": 1,
+      "colors": {
+        "id": "plum",
+        "revision": 1
+      },
+      "background": {
+        "id": "plum",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "great-vibes",
+        "color": "palette"
+      },
+      "layout": "classic",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "candy",
+      "name": "Candy",
+      "revision": 1,
+      "colors": {
+        "id": "candy",
+        "revision": 1
+      },
+      "background": {
+        "id": "candy",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "dancing-script",
+        "color": "palette"
+      },
+      "layout": "poster",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "zen",
+      "name": "Zen",
+      "revision": 1,
+      "colors": {
+        "id": "zen",
+        "revision": 1
+      },
+      "background": {
+        "id": "zen",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "sans",
+        "color": "palette"
+      },
+      "layout": "minimal",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "coquette",
+      "name": "Coquette",
+      "revision": 1,
+      "colors": {
+        "id": "coquette",
+        "revision": 1
+      },
+      "background": {
+        "id": "coquette",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "great-vibes",
+        "color": "palette"
+      },
+      "layout": "classic",
+      "coverPolicy": "preserve"
+    },
+    {
+      "id": "lagoon",
+      "name": "Lagoon",
+      "revision": 1,
+      "colors": {
+        "id": "lagoon",
+        "revision": 1
+      },
+      "background": {
+        "id": "lagoon",
+        "revision": 1,
+        "motion": "still"
+      },
+      "title": {
+        "font": "montserrat",
+        "color": "palette"
+      },
+      "layout": "immersive",
+      "coverPolicy": "preserve"
+    }
+  ],
+  "mapping": [
+    {
+      "themeId": "midnight",
+      "paletteId": "midnight",
+      "paletteRevision": 1,
+      "backgroundId": "midnight",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "emerald",
+      "paletteId": "emerald",
+      "paletteRevision": 1,
+      "backgroundId": "emerald",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "garnet",
+      "paletteId": "garnet",
+      "paletteRevision": 1,
+      "backgroundId": "garnet",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "nightfall",
+      "paletteId": "nightfall",
+      "paletteRevision": 1,
+      "backgroundId": "nightfall",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "plum",
+      "paletteId": "plum",
+      "paletteRevision": 1,
+      "backgroundId": "plum",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "candy",
+      "paletteId": "candy",
+      "paletteRevision": 1,
+      "backgroundId": "candy",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "sage",
+      "paletteId": "sage",
+      "paletteRevision": 1,
+      "backgroundId": "sage",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "zen",
+      "paletteId": "zen",
+      "paletteRevision": 1,
+      "backgroundId": "zen",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "coquette",
+      "paletteId": "coquette",
+      "paletteRevision": 1,
+      "backgroundId": "coquette",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "aurora",
+      "paletteId": "aurora",
+      "paletteRevision": 1,
+      "backgroundId": "aurora",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "starlight",
+      "paletteId": "starlight",
+      "paletteRevision": 1,
+      "backgroundId": "starlight",
+      "backgroundRevision": 1,
+      "backdrop": "star-ceiling",
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "rainfall",
+      "paletteId": "rainfall",
+      "paletteRevision": 1,
+      "backgroundId": "rainfall",
+      "backgroundRevision": 1,
+      "backdrop": "rainy-window",
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "snowfall",
+      "paletteId": "snowfall",
+      "paletteRevision": 1,
+      "backgroundId": "snowfall",
+      "backgroundRevision": 1,
+      "backdrop": "snowfall",
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "candlelight",
+      "paletteId": "candlelight",
+      "paletteRevision": 1,
+      "backgroundId": "candlelight",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "lagoon",
+      "paletteId": "lagoon",
+      "paletteRevision": 1,
+      "backgroundId": "lagoon",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    },
+    {
+      "themeId": "pearl",
+      "paletteId": "pearl",
+      "paletteRevision": 1,
+      "backgroundId": "pearl",
+      "backgroundRevision": 1,
+      "backdrop": null,
+      "motion": "preserve legacy backdropMotion verbatim",
+      "titleFace": "preserve legacy titleFont/titleColor/titleSize; use original theme defaults when unset"
+    }
+  ]
+}
